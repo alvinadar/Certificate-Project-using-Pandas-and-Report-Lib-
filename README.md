@@ -171,4 +171,3 @@ and update `fonts_path`, `template` and the output path in `certificate_generato
 ## Reference
 
 [pandas IO tools](https://pandas.pydata.org/docs/user_guide/io.html) — reading data from Excel, CSV, JSON, SQL and more.
-
